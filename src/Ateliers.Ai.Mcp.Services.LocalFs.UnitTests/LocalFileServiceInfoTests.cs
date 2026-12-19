@@ -66,7 +66,7 @@ public class LocalFileServiceInfoTests
     public void RepositoryUrl_ShouldMatchExpected()
     {
         // Arrange
-        var expectedUrl = new Uri("https://github.com/yuu-git/ateliers-ai-mcp-services");
+        var expectedUrl = new Uri("https://github.com/Ateliers-Dev/ateliers-ai-mcp-services");
 
         // Act
         var repositoryUrl = new LocalFileServiceInfo().RepositoryUrl;

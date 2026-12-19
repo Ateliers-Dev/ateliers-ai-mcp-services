@@ -1,7 +1,8 @@
 <Solution>
   <Folder Name="/Solution Items/">
     <File Path=".github/workflows/ci-cd.yml" />
-    <File Path=".github/workflows/update-project-knowledge.yml" />
+    <File Path=".github/nuget-feed.config.json" />
+    <File Path="NuGet.Config" />
     <File Path=".gitignore" />
     <File Path="LICENSE" />
     <File Path="README.md" />

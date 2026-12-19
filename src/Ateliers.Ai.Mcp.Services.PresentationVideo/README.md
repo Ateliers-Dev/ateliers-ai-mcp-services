@@ -296,4 +296,4 @@ MIT ライセンス - 詳細は [LICENSE](LICENSE) ファイルをご覧くだ�
 
 ---
 
-**[ateliers.dev](https://ateliers.dev)** | **[GitHub](https://github.com/yuu-git/ateliers-ai-mcp-services)** | **[NuGet](https://www.nuget.org/profiles/ateliers)**
+**[ateliers.dev](https://ateliers.dev)** | **[GitHub](https://github.com/Ateliers-Dev/ateliers-ai-mcp-services)** | **[NuGet](https://www.nuget.org/profiles/ateliers)**

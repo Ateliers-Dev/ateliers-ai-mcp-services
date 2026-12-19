@@ -5,6 +5,11 @@
 
 C# による [Model Context Protocol (MCP)] のサービス層実装です。
 
+## パッケージフィード
+
+新しいバージョンは Ateliers の Cloudflare R2 NuGet フィードから取得できます。既存の NuGet.org 公開版はそのまま残しています。
+
+このリポジトリの NuGet.Config は FEED_PUBLIC_BASE_URI を参照します。Ateliers の公開フィードのベース URI（末尾は /）を環境変数に設定してから、同梱の NuGet.Config を使って復元してください。Ateliers.* パッケージは R2 から、その他の依存パッケージは nuget.org から取得します。
 ## パッケージ
 
 ```bash
@@ -26,6 +31,9 @@ dotnet add package Ateliers.Ai.Mcp.Services.Git
 # 音声合成 (VOICEVOX)
 dotnet add package Ateliers.Ai.Mcp.Services.Voicevox
 
+# VOICEPEAK speech generation
+dotnet add package Ateliers.Ai.Mcp.Services.VoicePeak
+
 # Marp プレゼンテーション生成
 dotnet add package Ateliers.Ai.Mcp.Services.Marp
 
@@ -33,7 +41,7 @@ dotnet add package Ateliers.Ai.Mcp.Services.Marp
 dotnet add package Ateliers.Ai.Mcp.Services.Ffmpeg
 
 # プレゼンテーション動画生成
-dotnet add package Ateliers.Ai.Mcp.Tools.PresentationVideo
+dotnet add package Ateliers.Ai.Mcp.Services.PresentationVideo
 ```
 
 ## 機能
@@ -95,7 +103,7 @@ var options = new FfmpegServiceOptions
 ## 依存関係
 
 すべてのパッケージは以下に依存しています：
-- [Ateliers.Ai.Mcp.Core](https://www.nuget.org/packages/Ateliers.Ai.Mcp.Core/) - コアライブラリ
+- [Ateliers.Ai.Mcp.Core](https://github.com/Ateliers-Dev/ateliers-ai-mcp-core) - コアライブラリ
 
 ## Ateliers AI MCP エコシステム
 
@@ -119,4 +127,4 @@ MIT ライセンス - 詳細は [LICENSE](LICENSE) ファイルをご覧くだ�
 
 ---
 
-**[ateliers.dev](https://ateliers.dev)** | **[GitHub](https://github.com/yuu-git/ateliers-ai-mcp-services)** | **[NuGet](https://www.nuget.org/profiles/ateliers)**
+**[ateliers.dev](https://ateliers.dev)** | **[GitHub](https://github.com/Ateliers-Dev/ateliers-ai-mcp-services)**
