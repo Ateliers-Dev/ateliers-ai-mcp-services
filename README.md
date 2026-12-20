@@ -9,7 +9,8 @@ C# による [Model Context Protocol (MCP)] のサービス層実装です。
 
 新しいバージョンは Ateliers の Cloudflare R2 NuGet フィードから取得できます。既存の NuGet.org 公開版はそのまま残しています。
 
-このリポジトリの NuGet.Config は FEED_PUBLIC_BASE_URI を参照します。Ateliers の公開フィードのベース URI（末尾は /）を環境変数に設定してから、同梱の NuGet.Config を使って復元してください。Ateliers.* パッケージは R2 から、その他の依存パッケージは nuget.org から取得します。
+リポジトリの NuGet.Config に公開 R2 feed の URL を設定しています。認証や環境変数の設定なしに復元できます。Ateliers.* パッケージは R2 から、その他の依存パッケージは nuget.org から取得します。
+
 ## パッケージ
 
 ```bash
